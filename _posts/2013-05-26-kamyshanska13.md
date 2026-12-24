@@ -25,6 +25,7 @@ lastpage: 728
 page: 720-728
 order: 720
 cycles: false
+bibtex_author: Kamyshanska, Hanna and Memisevic, Roland
 author:
 - given: Hanna
   family: Kamyshanska

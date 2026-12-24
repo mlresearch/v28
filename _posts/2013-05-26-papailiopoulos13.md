@@ -26,6 +26,7 @@ lastpage: 755
 page: 747-755
 order: 747
 cycles: false
+bibtex_author: Papailiopoulos, Dimitris and Dimakis, Alexandros and Korokythakis, Stavros
 author:
 - given: Dimitris
   family: Papailiopoulos

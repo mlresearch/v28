@@ -25,6 +25,7 @@ lastpage: 418
 page: 410-418
 order: 410
 cycles: false
+bibtex_author: Maaten, Laurens and Chen, Minmin and Tyree, Stephen and Weinberger, Kilian
 author:
 - given: Laurens
   family: Maaten

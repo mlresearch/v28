@@ -24,6 +24,7 @@ lastpage: 61
 page: 53-61
 order: 53
 cycles: false
+bibtex_author: Lacoste-Julien, Simon and Jaggi, Martin and Schmidt, Mark and Pletscher, Patrick
 author:
 - given: Simon
   family: Lacoste-Julien

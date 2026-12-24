@@ -27,6 +27,7 @@ lastpage: 81
 page: 73-81
 order: 73
 cycles: false
+bibtex_author: Krummenacher, Gabriel and Soon Ong, Cheng and Buhmann, Joachim
 author:
 - given: Gabriel
   family: Krummenacher

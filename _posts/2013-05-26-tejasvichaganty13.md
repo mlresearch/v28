@@ -22,6 +22,7 @@ lastpage: 1048
 page: 1040-1048
 order: 1040
 cycles: false
+bibtex_author: Tejasvi Chaganty, Arun and Liang, Percy
 author:
 - given: Arun
   family: Tejasvi Chaganty

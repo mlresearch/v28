@@ -24,6 +24,7 @@ lastpage: 710
 page: 702-710
 order: 702
 cycles: false
+bibtex_author: Kontorovich, Aryeh and Nadler, Boaz and Weiss, Roi
 author:
 - given: Aryeh
   family: Kontorovich

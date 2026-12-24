@@ -30,6 +30,7 @@ lastpage: 261
 page: 253-261
 order: 253
 cycles: false
+bibtex_author: Chattopadhyay, Rita and Fan, Wei and Davidson, Ian and Panchanathan, Sethuraman and Ye, Jieping
 author:
 - given: Rita
   family: Chattopadhyay

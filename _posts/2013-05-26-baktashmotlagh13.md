@@ -24,6 +24,7 @@ lastpage: 458
 page: 450-458
 order: 450
 cycles: false
+bibtex_author: Baktashmotlagh, Mahsa and Harandi, Mehrtash and Bigdeli, Abbas and Lovell, Brian and Salzmann, Mathieu
 author:
 - given: Mahsa
   family: Baktashmotlagh

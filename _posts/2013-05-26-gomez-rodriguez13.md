@@ -25,6 +25,7 @@ lastpage: 674
 page: 666-674
 order: 666
 cycles: false
+bibtex_author: Gomez-Rodriguez, Manuel and Leskovec, Jure and Sch{\"{o}}lkopf, Bernhard
 author:
 - given: Manuel
   family: Gomez-Rodriguez

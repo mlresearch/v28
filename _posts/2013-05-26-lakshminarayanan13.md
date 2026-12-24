@@ -27,6 +27,7 @@ lastpage: 288
 page: 280-288
 order: 280
 cycles: false
+bibtex_author: Lakshminarayanan, Balaji and Roy, Daniel and Whye Teh, Yee
 author:
 - given: Balaji
   family: Lakshminarayanan

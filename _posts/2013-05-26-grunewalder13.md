@@ -27,6 +27,7 @@ lastpage: 1192
 page: 1184-1192
 order: 1184
 cycles: false
+bibtex_author: Grunewalder, Steffen and Arthur, Gretton and Shawe-Taylor, John
 author:
 - given: Steffen
   family: Grunewalder

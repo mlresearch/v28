@@ -22,6 +22,7 @@ lastpage: 692
 page: 684-692
 order: 684
 cycles: false
+bibtex_author: Dimitrakakis, Christos and Tziortziotis, Nikolaos
 author:
 - given: Christos
   family: Dimitrakakis

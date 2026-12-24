@@ -29,6 +29,7 @@ lastpage: 369
 page: 361-369
 order: 361
 cycles: false
+bibtex_author: Meent, Jan-Willem and Bronson, Jonathan and Wood, Frank and Gonzalez Jr., Ruben and Wiggins, Chris
 author:
 - given: Jan-Willem
   family: Meent

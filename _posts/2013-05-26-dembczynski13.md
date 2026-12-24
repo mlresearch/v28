@@ -26,6 +26,7 @@ lastpage: 1138
 page: 1130-1138
 order: 1130
 cycles: false
+bibtex_author: Dembczynski, Krzysztof and Jachnik, Arkadiusz and Kotlowski, Wojciech and Waegeman, Willem and Huellermeier, Eyke
 author:
 - given: Krzysztof
   family: Dembczynski

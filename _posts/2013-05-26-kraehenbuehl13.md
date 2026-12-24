@@ -24,6 +24,7 @@ lastpage: 521
 page: 513-521
 order: 513
 cycles: false
+bibtex_author: Kraehenbuehl, Philipp and Koltun, Vladlen
 author:
 - given: Philipp
   family: Kraehenbuehl

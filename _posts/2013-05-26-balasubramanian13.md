@@ -26,6 +26,7 @@ lastpage: 297
 page: 289-297
 order: 289
 cycles: false
+bibtex_author: Balasubramanian, Krishnakumar and Yu, Kai and Lebanon, Guy
 author:
 - given: Krishnakumar
   family: Balasubramanian

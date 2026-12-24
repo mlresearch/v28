@@ -26,6 +26,7 @@ lastpage: 959
 page: 951-959
 order: 951
 cycles: false
+bibtex_author: Emtiyaz Khan, Mohammad and Aravkin, Aleksandr and Friedlander, Michael and Seeger, Matthias
 author:
 - given: Mohammad
   family: Emtiyaz Khan

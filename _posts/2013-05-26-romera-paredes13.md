@@ -24,6 +24,7 @@ lastpage: 1452
 page: 1444-1452
 order: 1444
 cycles: false
+bibtex_author: Romera-Paredes, Bernardino and Aung, Hane and Bianchi-Berthouze, Nadia and Pontil, Massimiliano
 author:
 - given: Bernardino
   family: Romera-Paredes
